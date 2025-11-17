@@ -1,0 +1,1212 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --bg-color: rgb(23, 23, 58);
+    --bg-blue: blue;
+    --bg-light-pink: rgb(247, 229, 232);
+    --btn-bg: rgb(40, 41, 63);
+    --login-hover:rgb(228, 225, 225);
+    --signup-hover:rgb(54, 54, 201);
+    --dots-bg: #ebe7e7;
+}
+
+body {
+    font-family: "Apercu", "Segoe UI", "Roboto", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
+    font-weight: 400;
+    padding-top: 60px;
+}
+
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    width: 100%;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+}
+
+.bg-color{
+    background-color: var(--bg-light-pink);
+}
+
+.logo{
+    border: 3px solid black;
+}
+
+u{
+  padding-left: 1px;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+}
+
+.menu li {
+    margin: 0 15px;
+}
+
+.menu li a {
+    text-decoration: none;
+    color: black;
+    font-size: 14px;
+}
+
+.btn-btn{
+    background: none;
+    border: none;
+    font-size: 20px;
+    margin-left: 15%;
+}
+
+.nav-buttons {
+    display: flex;
+    align-items: center;
+}
+
+.nav-buttons .login {
+    margin-right: 15px;
+    text-decoration: none;
+    font-size: 15px;
+    padding: 5px 15px;
+    border-radius: 5px;
+    color: black;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.nav-buttons .signup {
+    text-decoration: none;
+    color: white;
+    background-color: blue;
+    padding: 5px 15px;
+    border-radius: 5px;
+    font-weight: 600;
+    font-size: 15px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.login:hover{
+    background-color: var(--login-hover);
+    color: blue;
+}
+.signup:hover{
+    background-color: var(--signup-hover);
+}
+
+#menu-bar{
+    display: none;
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 50px 20px;
+}
+
+.column-left {
+    width: 50%;
+    padding-right: 50px;
+    margin-left: 50px;
+}
+
+.column-left h1 {
+    font-size: 45px;
+    color: black;
+    /* margin-bottom: 10px; */
+}
+
+.image-container{
+    margin-top: -80px;
+    width: 100%;
+    height: 500px;
+    background-image: url("https://images.ctfassets.net/go6kr6r0ykrq/2UEe1Fq5uYb47i1bNNI85b/2c67880c10c08e75d19938f8a3330f5f/Carousel_2.svg");
+    background-size: cover;
+    background-size: 100% 100%;
+}
+
+.line-para{
+    position: relative;
+    top: 100px;
+    width: fit-content;
+    background-color: black;
+    color: white;
+    text-align: left;
+    padding: 0px 10px 0px 5px;
+    margin-bottom: 10px;
+    font-weight:700;
+}
+
+.dots{
+    display: flex;
+    align-items: center;
+    /* justify-content: center; */
+    border: 1px solid black;
+    /* width: 30%; */
+    width: fit-content;
+    height: 40px;
+    border-radius: 20px;
+    margin-left: 30%;
+    margin-top: -30px;
+    padding: 15px;
+    background-color: #ebe7e7;
+}
+
+.fa-circle{
+    padding-right: 10px;
+}
+
+.dot-line{
+    font-size: x-large;
+    padding-right: 10px;
+}
+.column-right {
+    width: 50%;
+    margin-left: 50px;
+    padding: 20px;
+}
+
+.column-right h2 {
+    font-size: x-large;
+    margin-bottom: 20px;
+    color: black;
+}
+
+form label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+form input {
+    width: 70%;
+    height: 50px;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid black;
+    border-radius: 5px;
+    /* font-size: 1em; */
+    
+}
+
+.column-right .signup {
+    width: 70%;
+    padding: 10px;
+    background-color:blue ;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.terms {
+    text-align: left;
+    font-size: 12px;
+    margin-top: 20px;
+    color: #666;
+}
+
+.social-media h4 {
+    margin: 20px 0px 20px;
+}
+
+.social-buttons {
+    display: flex;
+    gap: 20px;
+    width: fit-content;
+}
+
+.social-buttons button {
+    border: 1px solid black;
+    padding: 12px 20px 12px 20px;
+    border-radius: 5px;
+    background-color: white;
+    cursor: pointer;
+}
+
+.social-buttons button img {
+    width: 24px;
+    height: 24px;
+}
+
+ /* Find what's right for you */
+.find-courses{
+    height: 100vh;
+    background-color: rgb(247, 229, 232);
+}
+.find-right, p{
+    text-align: center;
+}
+
+.find-right{
+    font-size: xx-large;
+    padding: 80px 0px 0px;
+}
+
+.courses-left{
+    display: flex;
+    padding: 20px;
+}
+
+.courses-list{
+    list-style-type: none;
+    margin: 0px 30px 0px 50px;
+}
+
+.circle{
+    width: 30px;
+    height: 30px;
+    border: 1px solid #666;
+    color: #666;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.circle.active{
+    color: black;
+    border: 2px solid black;
+}
+
+.courses-box h2{
+    margin-bottom: 20px;
+}
+
+.courses-box-list{
+    list-style-type: none;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 15px;
+}
+
+.courses-box-list button {
+    width: 100%;
+    height: 50px;
+    border: 1px solid black;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s;
+}
+
+.courses-box-list button:hover {
+    background-color: #e2dfdf;
+}
+
+.courses-right{
+    float: right;
+    margin-top: -25%;
+}
+
+.courses-img-right{
+    margin-bottom: 20px;
+}
+
+.courses-para-right {
+    width: 60%;
+    text-align: center;
+}
+
+/* popular courses */
+.popular-courses{
+    height: 110vh;
+    background: linear-gradient(
+        to bottom,
+        rgb(23, 23, 58) 0%,
+        rgb(23, 23, 58) 50%,
+        rgb(23, 27, 131) 50%,
+        rgb(23, 27, 131) 100%
+    );
+    padding-top: 50px;
+}
+
+.sl-para, .pc-heading{
+    color: white;
+    text-align: center;
+}
+
+.sl-para{
+    letter-spacing: 2px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.pc-heading{
+    font-size: larger;
+}
+
+.pc-heading{
+    font-size: 40px;
+    font-weight: 700;
+    padding-bottom: 40px;
+}
+
+.tab-list{
+    display: flex;
+    justify-content:center;
+}
+
+.tab-list > .btn{
+    background-color: rgb(23, 23, 58);
+    color: white;
+    border-bottom: 2px solid white;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    padding: 10px 20px;
+}
+
+.btn-ai{
+    border-bottom: 4px solid yellow;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    padding: 10px 20px;
+    background-color: rgb(23, 23, 58);
+    color: white;
+}
+
+.course-flex{
+    margin: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.course-card{
+    background-color: white;
+    width: 250px;
+    height: auto;
+    border-radius: 5px;
+}
+
+.course-card hr{
+    margin-top: 100px;
+    border-top: 1px dotted gray;
+}
+.free-course{
+    height: fit-content;
+    background-color: rgb(248, 248, 154);
+    padding: 5px 0px 5px 10px;
+    border-radius: 5px;
+}
+
+.gen-ai-heading , .gen-ai-para{
+    padding: 10px 5px 0px 10px;
+    text-align: left;
+}
+
+.course-info{
+    margin-top: 100px;
+    border-top: 1px dotted gray;
+    padding: 10px 5px;
+}
+
+.course-info span{
+    border: none;
+    font-size: small;
+}
+
+.course-info .hr{
+    float: right;
+    padding-right: 5px;
+}
+
+.course-info i{
+    font-size: small;
+}
+
+.explore-button {
+    text-align: center;
+    margin: 50px 0px 0px 0px;
+}
+
+.explore-button a {
+    background-color: rgb(255, 217, 0);
+    color: #000;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-size: medium;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.explore-button a:hover {
+    background-color: rgb(255, 195, 0);
+}
+
+.full-catalog{
+    display: none;
+}
+/* hands-on learning */
+.hands-on-learning{
+    height: 120vh;
+    background-color: var(--bg-color);
+    padding-top: 50px;
+}
+
+.image-content-tablet{
+    display: none;
+}
+.text-content {
+    color: rgb(172, 166, 166);
+}
+
+.ai-assisted{
+    background-color:rgb(64, 64, 79);
+    margin-left: 100px;
+    padding: 10px 10px 5px 10px;
+    width: 30%;
+    border-radius: 5px;
+}
+
+.ai-assisted p {
+    text-align: left;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.text-content h2 {
+    margin-bottom: 10px;
+    color: white;
+}
+
+.learning-item {
+    margin-bottom: 30px;
+    margin-left: 100px;
+    padding-left: 10px;
+}
+
+.image-content img{
+    width: 50%;
+    float: right;
+    margin-top: -36%;
+    margin-right: 100px;
+    border-radius: 5px;
+}
+
+.two-buttons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    font-weight: 600;
+}
+
+.explore-features{
+    margin-top: 50px;
+}
+.explore-features a{
+    text-decoration: none;
+    color: rgb(255, 217, 0);
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-size: medium;
+    transition: background-color 0.3s;
+}
+
+.explore-features a:hover {
+    background-color: rgb(40, 41, 63);
+}
+
+/* job-readiness-section */
+.job-readiness-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+    max-width: 1200px;
+    margin: auto;
+    background-color: rgb(255, 250, 240);
+}
+
+.job-readiness-img-content {
+    flex: 1;
+}
+
+.job-readiness-img-content img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.job-readiness-text-content {
+    flex: 1;
+    max-width: 500px;
+    padding-left: 50px;
+}
+
+.powered-by {
+    font-size: 16px;
+    margin-bottom: 10px;
+    margin-left: -75%;
+}
+
+.job-readiness-heading{
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.beta {
+    width: 50px;
+    font-size: 16px;
+    font-weight: 500;
+    margin-top: 10px;
+    color: rgb(52, 51, 51);
+    padding: 3px 8px;
+    border: 1px solid rgb(110, 108, 108);
+    border-radius: 20px;
+}
+
+.description {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    text-align: left;
+}
+
+.try-it-out {
+    font-size: 18px;
+    color:blue;
+    background-color: rgb(255, 250, 240);
+    border: 2px solid blue;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+/* stories from people */
+.stories-section {
+    max-width: 1200px;
+    margin: auto;
+    padding: 40px 20px;
+    background-color: #F7F2EF;
+}
+
+.section-header {
+    margin-bottom: 40px;
+}
+
+.section-header h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    color: #1A1A1A;
+}
+
+.section-header p {
+    font-size: 18px;
+    text-align: left;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.explore-link {
+    font-size: 16px;
+    color: #4B3CFF;
+    text-decoration: none;
+    font-weight: bold;
+    float: right;
+    margin-top: -5%;
+}
+
+.explore-link:hover {
+    background-color: rgb(227, 218, 218);
+}
+
+.stories-grid {
+    display: flex;
+}
+
+.story-card {
+    background-color: #FFF;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: left;
+
+}
+
+.story-card img {
+    max-width: 100%;
+    height: 60%;
+    border: 1px solid black;
+    margin-bottom: 20px;
+}
+
+.story-card h3 {
+    font-size: 18px;
+    color: #1A1A1A;
+    margin-bottom: 10px;
+}
+
+.story-card p {
+    font-size: 18px;
+    color: black;
+    line-height: 1.5;
+    text-align: left;
+}
+
+/* join section */
+.join-section{
+    height: 50vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color: blue;
+}
+
+.join-on-something-big{
+    color: white;
+    font-size: xx-large;
+    font-weight: bold;
+}
+
+.join-on-para{
+     font-weight: 600;
+     font-size: large;
+}
+
+/* level up skills */
+.skills-section {
+    height: 80vh;
+    width: 100%;
+    background-color: var(--bg-color);
+    color: white;
+}
+
+.logo-2{
+    border: 2px solid white;
+}
+.skills-content {
+    width: 100%;
+    padding: 100px 0px 0px 0px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.skills-text-content {
+    width: 30%;
+}
+
+.skills-text-content h1 {
+    font-size: 40px;
+    margin: 15px 0px 10px 0px;
+}
+
+.skills-text-content p {
+    text-align: left;
+    line-height: 1.5;
+}
+
+.explore-business{
+    text-align: left;
+    font-weight: 600;
+}
+
+/* start for free */
+.start-section {
+    background-color: var(--bg-blue);
+}
+
+.start-text-content{
+    margin-left: -50%;
+}
+.skills-text-content p{
+    width: 90%;
+    margin-bottom: -10px;
+}
+.image-left {
+    width: 50%;
+}
+
+
+/* footer */
+.footer {
+    height: 100vh;
+    background-color: var(--bg-light-pink);
+    padding: 40px 20px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.footer-column {
+    margin: 10px 20px;
+}
+
+.footer-column .line-break{
+    text-align: left;
+    margin-bottom: 10px;
+    margin-top: 40px;
+}
+
+.footer-column .space{
+    margin-top: 40px;
+}
+
+.footer-column h4 {
+    font-size: 15px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.footer-column ul {
+    list-style: none;
+    
+}
+
+.footer-column ul li {
+    margin-bottom: 10px;
+}
+
+.footer-column ul li a {
+    text-decoration: none;
+    color: black;
+    transition: color 0.3s ease;
+}
+
+.footer-column ul li a:hover {
+    color: blue;
+}
+
+.social-icons a {
+    font-size: 16px;
+    margin-right: 5px;
+}
+
+.footer-column .last-logo{
+    font-size: 11px;
+    margin-top: 350px;
+}
+
+.last-logo .skill-soft{
+    margin-top: 5px;
+    text-align: left;
+    letter-spacing: 1px;
+}
+.footer-column img {
+    margin-top: 10px;
+}
+
+.privacy-policy{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    font-size: small;
+}
+
+@media (min-width:320px) and (max-width:1152px) {
+    nav ul li a{
+        display: none;
+    }
+
+    #menu-bar{
+        margin-right: 30px;
+        font-size: 30px;
+        display: block;
+    }
+}
+
+@media screen and (min-width: 768px) and (max-width:991px){
+    .container {
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        padding: 30px 10px;
+    }
+
+    .column-left {
+        width: 100%;
+        margin-bottom: 50px;
+    }
+
+    .column-left h1 {
+        font-size: 60px;
+    }
+
+    .line-para {
+        font-size: 14px;
+        padding: 5px 10px;
+    }
+
+    .dots {
+        margin-left: 40%;
+        font-size: smaller;
+    }
+
+    form input {
+        width: 100%;
+    }
+
+    .column-right{
+        width: 70%;
+    }
+    .column-right .signup {
+        width: 100%;
+    }
+
+    .social-buttons button {
+        padding: 10px 15px;
+    }
+
+    /* right for you */
+    .courses-right{
+        display: none;
+    }
+
+    /* popular courses */
+    .popular-courses{
+        height: 95vh;
+        /* width: 100%; */
+    }
+    .course-flex{
+        /* width: 100%; */
+        flex-wrap: wrap;
+    }
+
+    .course-card{
+        width: 300px;
+    }
+    
+    /* .hands-on-learning{
+        height: 150vh;
+        width: 100%;
+    } */
+
+    
+   
+    .hands-on-learning{
+        height: 130vh;
+        flex-direction: column;
+    }
+
+    .image-content-tablet{
+        display: block;
+    }
+
+    .image-content-tablet img{
+        
+        width: 100%;
+        padding: 20px;
+    }
+    .image-content{
+       display: none;
+    }
+   
+    .ai-assisted{
+        width: fit-content;
+        margin: 20px;
+    }
+
+    .learning-item{
+        margin: 30px;
+    }
+
+    /* job readiness section */
+    .job-readiness-section{
+        flex-direction: column;
+        /* margin: 0; */
+        padding: 20px;
+    }
+
+    .job-readiness-text-content{
+        padding: 20px 0px;
+    }
+
+    /* stories section */
+    .stories-grid{
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .story-card h3{
+        font-size: 25px;
+        font-weight: 500;
+    }
+
+    .story-card p{
+        font-size: medium;
+        width: 60%;
+    }
+
+    /* level up skills */
+    .skills-section{
+        height: 100vh;
+        width: 100%;
+    }
+
+    /* footer */
+    .footer{
+        height: auto;
+        width: 100%;
+    }
+
+    .footer-container{
+        hr{
+            display: none;
+        }
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+    }
+
+    .privacy-policy{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    
+}
+
+/* Mobile Screens */
+@media screen and (max-width: 767px) {
+    .container {
+        flex-direction: column;
+        padding: 20px 10px;
+    }
+
+    .column-left,
+    .column-right {
+        width: 100%;
+        margin: 0;
+    }
+
+    .column-left h1 {
+        font-size: 40px;
+    }
+
+    .image-container {
+        height: 400px;
+    }
+
+    .line-para {
+        font-size: 12px;
+        padding: 5px;
+    }
+
+    .dots {
+        justify-content: center;
+        width: fit-content;
+    }
+
+    .column-right h2 {
+        margin-top: 50px;
+    }
+
+    form input {
+        width: 100%;
+        height: 40px;
+    }
+
+    .column-right .signup {
+        width: 100%;
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .social-media h4 {
+        margin-bottom: 10px;
+    }
+
+    .social-buttons button {
+        padding: 10px 15px;
+    }
+    
+    .find-courses{
+        height: auto;
+        /* flex-direction: column; */
+        /* display: flex;
+        flex-direction: column; */
+        text-align: left;
+    }
+
+    .find-right, .learn-about, .find-courses p{
+        text-align: left;
+    }
+
+    .courses-list{
+        flex-direction: column;
+        order: 2;
+        display: none;
+    }
+    .courses-box-list{
+
+        grid-template-columns: repeat(1, 1fr);
+        text-align: left;
+        order: 1;
+    }
+
+    .courses-right{
+        display: none;
+    }
+
+
+    .popular-courses{
+        height: auto;
+    }
+    .tab-list .btn{
+        display: none;
+    }
+
+    .btn-ai{
+        border: none;
+    }
+
+    .course-flex{
+        /* display: flex; */
+        flex-direction: column;
+        /* margin: 0; */
+        /* padding: 0; */
+    }
+
+    .course-card{
+        width: 100%;
+    }
+
+    .explore-button{
+      
+    }
+
+    .full-catalog{
+        display: block;
+
+    }
+
+    .hands-on-learning{
+        height: 120vh;
+        flex-direction: column;
+    }
+
+    
+    .image-content-tablet{
+        display: block;
+    }
+
+    .image-content-tablet img{
+        
+        width: 100%;
+        padding: 20px;
+    }
+    .image-content{
+       display: none;
+    }
+
+    .ai-assisted{
+        width: fit-content;
+        margin: 20px;
+    }
+
+    .learning-item{
+        margin: 30px;
+    }
+
+    
+   
+
+    .job-readiness-section{
+        flex-direction: column;
+        /* margin: 0; */
+        padding: 20px;
+    }
+
+    .job-readiness-text-content{
+        padding: 20px 0px;
+        
+    }
+
+    .stories-section{
+        /* flex-direction: column; */
+    }
+
+    .stories-grid{
+        flex-direction: column;
+    }
+
+    .story-card h3{
+        font-size: 25px;
+        font-weight: 500;
+    }
+
+    .story-card p{
+        font-size: medium;
+        width: 60%;
+    }
+
+    /* join section */
+    .join-section{
+        flex-direction: column;
+        height: auto;
+        align-items: center;
+        text-align: center;
+    }
+
+    .join-on-something-big{
+        margin: 10px;
+    }
+
+    /* level up skills */
+    .skills-section{
+        height: auto;
+        width: 100%;
+    }
+
+    .skills-content{
+        flex-direction: column;
+        align-items: center;
+        /* margin: 10px; */
+    }
+   .skills-text-content{
+    /* height: auto; */
+    /* flex-direction: column; */
+    width: 100%;
+    padding: 20px;
+    /* text-align: center; */
+   }
+
+   .skills-img{
+    width: 100%;
+    /* padding: 20px; */
+    text-align: center;
+   }
+
+   /* start for free */
+   .images{
+    text-align: center;
+   }
+
+   .start-text-content{
+    width: 100%;
+    /* text-align: center; */
+    padding-left: 40%;
+   }
+
+   /* footer */
+   .footer{
+    height: auto;
+    width: fit-content;
+   }
+
+   .footer-container{
+    flex-wrap: wrap;
+   }
+
+   .privacy-policy{
+    flex-direction: column;
+   }
+}
